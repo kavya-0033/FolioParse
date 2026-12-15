@@ -1,0 +1,6 @@
+{
+  "name": "FolioParse",
+  "description": "Automated resume parser that extracts and categorizes candidate details, skills, experience, and education from PDFs and documents into a searchable repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
